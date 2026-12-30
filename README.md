@@ -8,7 +8,7 @@
 
 ## ⬇ Download
 
-**[⬇ Download CarSpeedScreen.apk](https://github.com/jalalg75/car-speed-screen/releases/latest/download/CarSpeedScreen.apk)** — Version 1.9 (about 3.3 MB)
+**[⬇ Download CarSpeedScreen.apk](https://github.com/jalalg75/car-speed-screen/releases/latest/download/CarSpeedScreen.apk)** — Version 2.0 (about 3.3 MB)
 
 Easy download page (type this in the car browser — jalalg75 dot github dot io slash car-speed-screen):
 
