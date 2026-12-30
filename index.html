@@ -1,20 +1,125 @@
-<!DOCTYPE html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
-<title>Car Speed Screen</title><style>
-body{font-family:system-ui,sans-serif;margin:0;background:#ece7f7;color:#241b3a}
-.wrap{max-width:760px;margin:0 auto;padding:28px 18px 48px}
-.card{background:#fff;border-radius:24px;padding:28px;box-shadow:0 12px 40px rgba(60,40,120,.14);text-align:center}
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Car Speed Screen — free home screen for Android car screens</title>
+<meta name="description" content="Car Speed Screen: GPS speed, travel dua, 42 themes, maps choice, music, prayer times and weather for Android car screens. Free, no ads, no account.">
+<style>
+body{font-family:system-ui,-apple-system,Segoe UI,Roboto,Arial,sans-serif;margin:0;background:#ece7f7;color:#241b3a;line-height:1.55}
+.wrap{max-width:900px;margin:0 auto;padding:22px 16px 56px}
+.card,section{background:#fff;border-radius:24px;padding:28px;margin-top:18px;box-shadow:0 10px 34px rgba(60,40,120,.12)}
+.hero{text-align:center;padding-top:34px}
 img.icon{width:128px;height:128px;border-radius:28px}
-h1{margin:14px 0 6px;font-size:34px} .sub{color:#5b5470;font-size:18px}
-a.dl{display:inline-block;margin:22px 0 8px;background:#6d28d9;color:#fff;font-size:22px;font-weight:700;
-padding:16px 42px;border-radius:999px;text-decoration:none;box-shadow:0 8px 24px rgba(60,40,120,.3)}
-.small{color:#7a7390;font-size:14px}
-section{background:#fff;border-radius:24px;padding:24px 28px;margin-top:18px;box-shadow:0 8px 28px rgba(60,40,120,.10)}
-h2{margin-top:0} li{margin:10px 0;font-size:17px;line-height:1.5}
-.foot{text-align:center;color:#7a7390;margin-top:22px}
+img.preview{width:100%;height:auto;border-radius:18px;margin-top:20px;border:1px solid #ddd6f2}
+h1{margin:14px 0 6px;font-size:38px;line-height:1.15}
+h2{margin:0 0 14px;font-size:27px}
+h3{margin:22px 0 6px;font-size:20px}
+.sub{color:#5b5470;font-size:19px;margin:6px 0}
+a.dl{display:inline-block;margin:20px 0 8px;background:#6d28d9;color:#fff;font-size:24px;font-weight:700;padding:18px 48px;border-radius:999px;text-decoration:none;box-shadow:0 8px 24px rgba(60,40,120,.3)}
+.small{color:#7a7390;font-size:15px}
+.addr{background:#241b3a;color:#fff;border-radius:18px;padding:20px 14px;margin:18px 0;text-align:center}
+.addr .big{font-family:Consolas,Menlo,monospace;font-size:30px;font-weight:700;word-break:break-all;line-height:1.3}
+.addr .spell{font-size:19px;color:#d9d0f5;margin-top:10px}
+.urdu{direction:rtl;text-align:right;font-size:19px;line-height:1.9}
+.grid{display:block}
+.feat{border-top:1px solid #eee9fa;padding:16px 0}
+.feat:first-of-type{border-top:none}
+.feat b{font-size:19px}
+ol li,ul li{margin:12px 0;font-size:18px}
+.num{font-size:34px;font-weight:800;color:#6d28d9}
+.stats{text-align:center}
+.stats span{display:inline-block;margin:8px 14px;font-size:17px;color:#5b5470}
+.stats b{display:block;font-size:28px;color:#241b3a}
+.faq p{margin:6px 0 18px;font-size:17px}
+.foot{text-align:center;color:#7a7390;margin-top:24px;font-size:16px}
+@media(max-width:560px){h1{font-size:31px}.addr .big{font-size:23px}a.dl{font-size:21px;padding:16px 34px}.card,section{padding:22px 18px}}
 </style></head><body><div class="wrap">
-<div class="card"><img class="icon" src="icon.png" alt="Car Speed Screen icon"><h1>Car Speed Screen</h1>
-<p class="sub">A beautiful home screen for your Android car screen</p><a class="dl" href="https://github.com/jalalg75/car-speed-screen/releases/latest/download/CarSpeedScreen.apk">⬇ Download</a>
-<p class="small">Version 1.4 · About 14 MB · Free · No ads · No account</p></div>
-<section><h2>What it does</h2><ul><li>Opens by itself when the car starts — travel dua plays automatically</li><li>Big GPS speed — over the limit a voice says "Speed is high, please reduce it"</li><li>Your country's famous place in the background (Kuwait Towers in Kuwait)</li><li>Map asks first: Google Maps, Waze or Others</li><li>42 themes in a Settings gallery — you pick, it stays</li><li>Your name beside the logo, your number plate on the car</li><li>All Apps — every app on your screen in one place</li><li>Your own music: Bluetooth, USB or your music apps</li><li>Prayer times, Qibla, weather and clock by GPS</li><li>English by default; Urdu and Arabic in Settings · any country, any car</li><li>Update inside the app — new version installs over the old, settings kept</li></ul></section>
-<section><h2>Install it in your car</h2><ol><li><b>Connect the car screen to Wi-Fi.</b> Your phone's hotspot is enough.</li><li><b>Open this page in the car's browser</b> and tap <b>Download</b>. Or copy the file to a USB stick.</li><li><b>Open the file and tap Install.</b> If asked, turn on <b>Allow from this source</b>.</li><li><b>Open the app</b> and allow Location.</li><li><b>Set as home screen:</b> Settings → Set as home screen → Car Speed Screen → Always.</li></ol></section>
-<p class="foot">Please drive carefully. Set it up while parked.<br>Developer: Jalal Uddin</p></div></body></html>
+
+<div class="card hero">
+<img class="icon" src="icon.png" alt="Car Speed Screen icon">
+<h1>Car Speed Screen</h1>
+<p class="sub">A beautiful home screen for your Android car screen — in any country, in any car.</p>
+<a class="dl" href="https://github.com/jalalg75/car-speed-screen/releases/latest/download/CarSpeedScreen.apk">&#11015; Download</a>
+<p class="small">Version 1.4 &middot; About 14 MB &middot; Free &middot; No ads &middot; No account</p>
+<img class="preview" src="preview.png" alt="Preview of the Car Speed Screen home screen with Kuwait Towers in the background">
+<p class="small">Home screen preview — Kuwait Towers behind your car. Your own country shows its own famous place.</p>
+</div>
+
+<section>
+<h2>How to open this page in your car</h2>
+<p style="font-size:18px">You do not need to know anything about GitHub. Just type this address in the address bar of the browser in your car screen, exactly like this:</p>
+<div class="addr">
+<div class="big">jalalg75.github.io/car-speed-screen</div>
+<div class="spell">jalalg75 &nbsp;dot&nbsp; github &nbsp;dot&nbsp; io &nbsp;slash&nbsp; car-speed-screen</div>
+</div>
+<p class="urdu">گاڑی کی اسکرین کے براؤزر میں اوپر والے خانے میں یہی پتہ لکھیں: پہلے jalalg75، پھر نقطہ، پھر github، پھر نقطہ، پھر io، پھر ترچھی لکیر، پھر car-speed-screen۔ صفحہ کھل جائے تو بڑا Download والا بٹن دبائیں۔</p>
+</section>
+
+<section class="stats">
+<span><b>42</b>themes</span><span><b>34</b>country backgrounds</span><span><b>3</b>languages</span><span><b>Free</b>no ads, no account</span>
+</section>
+
+<section>
+<h2>See what it does</h2>
+<div class="feat"><b>Opens by itself, with the travel dua</b><p>Start the car and the screen comes up on its own. The travel dua (Dua-e-Safar) plays automatically, beginning with Bismillah. You can turn the automatic dua off in Settings.</p></div>
+<div class="feat"><b>Big GPS speed, and a voice that warns you</b><p>Your speed is shown large and clear. Go over the limit and a voice says, &ldquo;Speed is high, please reduce it&rdquo; — in your own language, not just a beeping tone.</p></div>
+<div class="feat"><b>Your country in the background</b><p>The famous place of the country you are driving in sits faded behind the road — Kuwait Towers in Kuwait, and 34 countries in all. It changes by itself from GPS when you cross a border.</p></div>
+<div class="feat"><b>Maps: you choose</b><p>Tap Map and it asks first: Google Maps, Waze, or Others — Others shows the map apps already installed on your screen. It never forces one map on you.</p></div>
+<div class="feat"><b>42 themes, picked by you</b><p>Open Settings &rarr; Themes and pick from a gallery of previews — day, dusk and night styles. The one you pick stays. Nothing changes by itself unless you switch that on.</p></div>
+<div class="feat"><b>Your name, your car, your number plate</b><p>Choose your car brand and its logo shows on the home screen. Write your own name beside the logo, and type your number in Settings — it appears on the car&rsquo;s number plate, exactly where the plate is.</p></div>
+<div class="feat"><b>All Apps, everything in one place</b><p>Every app installed on your Android screen is listed with its real icon, A to Z, with search. Long-press to pin your favourites or add them to the bottom dock.</p></div>
+<div class="feat"><b>Your own music</b><p>Play from Bluetooth, from USB files or a USB folder, or open any music app you already have. The Music button never starts the dua.</p></div>
+<div class="feat"><b>Prayer times, weather and clock</b><p>Next prayer, Qibla direction, weather and time for your city, worked out from GPS. English by default; Urdu and Arabic are in Settings and are remembered.</p></div>
+<div class="feat"><b>Updates that keep everything</b><p>When a new version comes, Settings &rarr; Update inside the app downloads it and installs it over the old one. Your car, name, plate and settings stay as they are.</p></div>
+</section>
+
+<section>
+<h2>Install it in your car</h2>
+<ol>
+<li><b>Park the car first.</b> Do all of this while parked, never while driving.</li>
+<li><b>Connect the car screen to Wi-Fi.</b> Your phone&rsquo;s hotspot is enough.</li>
+<li><b>Open the browser in the car screen</b> and type this address in the top address bar:
+<div class="addr"><div class="big">jalalg75.github.io/car-speed-screen</div>
+<div class="spell">jalalg75 dot github dot io slash car-speed-screen</div></div></li>
+<li><b>Tap the big Download button</b> on this page. The file <b>CarSpeedScreen.apk</b> will download (about 14 MB).</li>
+<li><b>Open the downloaded file and tap Install.</b> If Android asks for permission, tap <b>Settings</b> in that message and turn on <b>Allow from this source</b> (on older screens it may say <b>Unknown sources</b>), then go back and tap Install again.</li>
+<li><b>Open Car Speed Screen</b> and allow <b>Location</b>, so speed, city, weather and prayer times work.</li>
+<li><b>Set it as the home screen:</b> in the app open <b>Settings &rarr; Set as home screen</b>, choose <b>Car Speed Screen</b> and tap <b>Always</b>. Now it comes up by itself when the car starts.</li>
+<li><b>Make it yours:</b> in Settings choose your car brand, write your name, type your number plate, and pick a theme you like.</li>
+</ol>
+<h3>No browser in the car? Use a USB stick</h3>
+<p style="font-size:18px">Download the file on your phone or computer from this same page, copy <b>CarSpeedScreen.apk</b> to a USB stick, put the stick in the car, open the file from the USB and tap Install. The rest of the steps are the same.</p>
+<h3 class="urdu">اردو میں آسان طریقہ</h3>
+<ol class="urdu">
+<li>گاڑی کھڑی کر کے اسکرین کو موبائل کے ہاٹ اسپاٹ یا وائی فائی سے جوڑیں۔</li>
+<li>گاڑی کے براؤزر میں یہ پتہ لکھیں: jalalg75.github.io/car-speed-screen</li>
+<li>بڑا Download والا بٹن دبائیں، فائل ڈاؤن لوڈ ہو جائے گی۔</li>
+<li>فائل کھول کر Install دبائیں۔ اجازت مانگے تو Allow from this source آن کر کے واپس آ کر دوبارہ Install دبائیں۔</li>
+<li>ایپ کھول کر Location کی اجازت دیں۔</li>
+<li>Settings میں Set as home screen دبا کر Car Speed Screen اور Always منتخب کریں۔ اب گاڑی اسٹارٹ ہوتے ہی ایپ خود آ جائے گی۔</li>
+<li>Settings میں اپنی گاڑی، اپنا نام، نمبر پلیٹ اور پسند کی تھیم رکھ لیں۔</li>
+</ol>
+</section>
+
+<section>
+<h2>Updating later</h2>
+<p style="font-size:18px">Two easy ways, both keep your settings: open <b>Settings &rarr; Update</b> inside the app and tap Download &amp; install, or come back to this page — <b>jalalg75.github.io/car-speed-screen</b> — download again and install over the old app. Do not uninstall first; installing over the top is what keeps your name, plate and theme.</p>
+</section>
+
+<section class="faq">
+<h2>Questions</h2>
+<h3>Will it work in my car?</h3>
+<p>It needs an Android car screen (Android 5.0 or newer) with GPS. It works in any car and any country. Doors, fuel and gear only show when your car screen itself reports them — many aftermarket screens do not, and then those cards simply stay quiet.</p>
+<h3>Why is the speed 0 or wrong?</h3>
+<p>Speed comes from GPS. Under a roof, in a basement or between tall buildings the GPS signal is weak. Drive out into the open and give it a minute. Also check Location permission is allowed for the app.</p>
+<h3>It says &ldquo;App not installed&rdquo;</h3>
+<p>Usually the download did not finish, or an older copy is in the way. Delete the downloaded file, download it again fully, then install. If it still fails, restart the car screen and try once more. Installing the new version over the old one is normal and keeps your settings.</p>
+<h3>The browser warns about the download</h3>
+<p>Old car browsers often warn about any app file. This page is the official place for this app. If the car browser refuses, use the USB stick method above instead — it avoids the browser completely.</p>
+<h3>Does it need internet?</h3>
+<p>Not for daily driving: speed, dua, themes, prayer times and the basic map work offline. Internet is used for weather, detailed map pictures, city name lookup and updates.</p>
+<h3>What about my privacy?</h3>
+<p>No account, no ads. Your name, number plate and settings stay on your own screen. Nothing about you is sent anywhere.</p>
+</section>
+
+<p class="foot">Please drive carefully. Road signs and your own eyes always come first. Set it up while parked.<br>Developer: Jalal Uddin</p>
+</div></body></html>
