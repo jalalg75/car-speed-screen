@@ -1,4 +1,4 @@
-# Car Speed Screen
+# Speedo Theme
 
 ![Car Speed Screen icon](icon.png)
 
@@ -8,7 +8,7 @@
 
 ## ⬇ Download
 
-**[⬇ Download CarSpeedScreen.apk](https://github.com/jalalg75/car-speed-screen/releases/latest/download/CarSpeedScreen.apk)** — Version 2.3 (about 3.3 MB)
+**[⬇ Download CarSpeedScreen.apk](https://github.com/jalalg75/car-speed-screen/releases/latest/download/CarSpeedScreen.apk)** — Version 3.0 (about 8.4 MB)
 
 Easy download page (type this in the car browser — jalalg75 dot github dot io slash car-speed-screen):
 
@@ -35,7 +35,7 @@ You do not need to know anything about GitHub. Type that address, tap the big Do
 1. **Park the car first.** Do this while parked, never while driving.
 2. **Connect the car screen to Wi-Fi** (phone hotspot is enough).
 3. **Open the car browser** and type: **jalalg75.github.io/car-speed-screen** (jalalg75 dot github dot io slash car-speed-screen).
-4. **Tap the big Download button** — `CarSpeedScreen.apk` downloads (about 3.3 MB).
+4. **Tap the big Download button** — `CarSpeedScreen.apk` downloads (about 8.4 MB).
 5. **Open the file, tap Install.** If asked, turn on **Allow from this source** (older screens: **Unknown sources**), go back, Install again.
 6. **Open the app, allow Location** for speed, city, weather and prayer times.
 7. **Set as home screen:** Settings → Set as home screen → Car Speed Screen → **Always**. Now it comes up by itself when the car starts.
